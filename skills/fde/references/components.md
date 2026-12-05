@@ -13,8 +13,8 @@ files first; component inventory and provider choices can change by project.
 | Admin workspace | Sidebar inside content, Breadcrumb, Tabs |
 | Async work | Loading, empty, error, disabled, success and cancellation states |
 
-Use the installed `@zyx1121` components instead of forking them; change them in
-the registry and reinstall with `shadcn add @zyx1121/<name> -o`. For Base UI-based
+Use the installed `@zyx` components instead of forking them; change them in
+the registry and reinstall with `shadcn add @zyx/<name> -o`. For Base UI-based
 components, inspect exports: composition uses render rather than Radix asChild.
 Buttons inside forms may require explicit type="submit". React action resets can
 affect uncontrolled fields; preserve user input on validation errors.
