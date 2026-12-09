@@ -53,7 +53,7 @@ the zyx/shadcn starter, read [composition notes](references/components.md) as ne
 A dev server never prefetches links and compiles each page on its first visit,
 so it feels slower than the finished product. Before a client or another person
 uses the demo, switch the workspace to its production mode when it has one
-(dev.zyx.tw: `scripts/demo show`), and back to its edit mode before the next
+(the client POC workspace: `scripts/demo show`), and back to its edit mode before the next
 change (`scripts/demo edit`). Report which mode the demo is left in.
 
 A sync doesn't restart stopped services. If startup or dependency/config changes
